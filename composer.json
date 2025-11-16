@@ -1,6 +1,7 @@
 {
   "name": "cahuk/sitemap-generator",
-  "description": "Sitemap generator",
+  "description": "Flexible PHP sitemap generator",
+  "version": "1.0.0",
   "keywords": [
     "sitemap",
     "sitemap generator",

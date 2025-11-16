@@ -1,0 +1,7 @@
+/.idea
+.phpunit.result.cache
+/.env
+.DS_Store
+/vendor
+composer.lock
+sitemap-*.xml

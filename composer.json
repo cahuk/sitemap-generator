@@ -1,0 +1,40 @@
+{
+  "name": "cahuk/sitemap-generator",
+  "description": "Sitemap generator",
+  "keywords": [
+    "sitemap",
+    "sitemap generator",
+    "sitemap-index.xml",
+    "sitemap.xml"
+  ],
+  "type": "library",
+  "homepage": "https://github.com/cahuk/sitemap-generator",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Oleksandr Cholovskyi",
+      "email": "webcahuk@gmail.com",
+      "role": "Backend engineer"
+    }
+  ],
+  "scripts": {
+    "test": "phpunit"
+  },
+  "require": {
+    "php": ">=8.3.0",
+    "ext-dom": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cahuk\\SitemapGenerator\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Cahuk\\SitemapGenerator\\Tests\\": "tests/"
+    }
+  }
+}
